@@ -1,2 +1,2 @@
-# lectii_franceza
-Lectii la limba franceza
+# lectii
+Materii de studiu Maistri anul I
